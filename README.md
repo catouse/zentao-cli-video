@@ -2,7 +2,14 @@
 
 这支像素动画用一座湖畔小镇的建造过程，演示项目负责人如何通过 AI 助手查询禅道任务、读取施工图并同步验收结果。全片 55.8 秒，60 fps。横竖版共用对话和配乐，各自设计了镜头、帆船航线和文字布局。
 
-[![湖畔小镇横版封面](promo/ZenTao-CLI-cover.png)](promo/ZenTao-CLI.mp4)
+https://github.com/user-attachments/assets/8675cfe1-8fd3-4c1b-9cbb-1c826f095612
+
+<details>
+<summary>观看竖版</summary>
+
+https://github.com/user-attachments/assets/d18897b9-5267-4aaa-9db8-293a0e438d65
+
+</details>
 
 | 画幅 | 成片 | 封面 | 单独导出 |
 | --- | --- | --- | --- |
